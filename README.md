@@ -13,7 +13,7 @@ A full-stack workforce lifecycle platform — configurable onboarding/offboardin
 [![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[Live Demo](https://hr.geco.asia) · [Design System](https://hr.geco.asia/styleguide) · [Portfolio](https://hvaldez.netlify.app)
+[Live Demo](https://geco-hr-system.netlify.app/) · [Design System](https://geco-hr-system.netlify.app/styleguide)
 
 </div>
 

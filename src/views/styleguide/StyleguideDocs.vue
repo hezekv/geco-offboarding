@@ -626,7 +626,7 @@
         <div class="flex items-center gap-4">
           <span class="text-[13px] text-[#475569] transition-opacity duration-200 group-hover:opacity-0">4/7 tasks</span>
           <span class="relative inline-flex items-center">
-            <span class="relative z-[2] inline-flex items-center rounded-full bg-[#0E5A8C] px-3.5 py-1.5 text-[13px] font-semibold leading-none text-white transition-transform duration-200 group-hover:-translate-x-[calc(100%+8px)]">In Progress</span>
+            <span class="relative z-[2] inline-flex items-center rounded-full bg-[#0E5A8C] px-4 py-2 text-[13px] font-semibold leading-none text-white transition-transform duration-200 group-hover:-translate-x-[calc(100%+28px)]">In Progress</span>
             <button type="button" class="absolute right-0 inline-flex translate-x-[6px] items-center gap-1.5 whitespace-nowrap rounded-full border border-[#122033] bg-[#F7FAFC] px-3 py-1.5 text-[13px] font-semibold text-[#122033] opacity-0 transition-[opacity,transform] duration-200 hover:bg-[#eef2f7] group-hover:translate-x-0 group-hover:opacity-100" @click="showToast('Opening profile…')">
               Open profile <ExternalLink class="h-3.5 w-3.5" />
             </button>
